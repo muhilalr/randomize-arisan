@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -17,7 +17,11 @@
   </head>
   <body>
     <div id="app">
-      <div id="names" class="container" v-if="state">
+      <div
+        id="names"
+        class="container animate__animated animate__fadeInDownBig"
+        v-if="state"
+      >
         <div class="logo">
           <h1>Who can get arisan</h1>
         </div>
@@ -55,7 +59,15 @@
         class="container animate__animated animate__fadeInDownBig"
         v-if="!state"
       >
-        Result
+        <div class="result_container">
+          <h1>The Winner is :</h1>
+          <div class="result_value">{{ result }}</div>
+          <div class="action_button" @click="resetApp">Mulai Baru</div>
+          <br />
+          <div class="action_button btn2" @click="getNewResult">
+            Ganti Pemenang
+          </div>
+        </div>
       </div>
     </div>
   </body>
